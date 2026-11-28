@@ -5,3 +5,5 @@ Gold (XAUUSD සහ Gold Futures) ගැන මූලික contract math එක
 ## පාඩම් මාලාව
 
 - [හැඳින්වීම සහ සති 8ක පුහුණු සැලැස්ම](00-introduction/README.md)
+
+- [Module 1 — Gold Market Mechanics & Contract Math](01-gold-market-mechanics/README.md)

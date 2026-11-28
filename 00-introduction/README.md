@@ -4,7 +4,7 @@
 
 අඳුරේ අතගාන එක නවත්තලා, ගැඹුරින් ඉගෙනගෙන Trader කෙනෙක් වෙන්න ඔයා ගත්ත තීරණය තමයි මේ පාඩම් මාලාවේ ආරම්භය. YouTube එකෙන් එක එක concepts ඉගෙන ගත්තත්, ඒවා එකට සම්බන්ධ කරලා chart එකක පරීක්ෂා කරන්න පිළිවෙළක් ඕන. ඒ සඳහා අපි modules පහක් ඔස්සේ පාඩමෙන් පාඩම ඉදිරියට යමු.
 
-## Module 1 — Gold Market Mechanics & Contract Math
+## [Module 1 — Gold Market Mechanics & Contract Math](../01-gold-market-mechanics/README.md)
 
 Gold මිල වෙනස් වෙනකොට ඒක position එකේ ලාභයට, පාඩුවට සහ risk එකට බලපාන විදිය මෙතැනදී ඉගෙන ගන්නවා.
 
@@ -57,7 +57,7 @@ Gold මිල වෙනස් වෙනකොට ඒක position එකේ ල�
 
 ## Lesson 1 පටන් ගන්න කලින්
 
-Lesson 1 එකෙන් Module 1 සහ Module 2 වල මූලික කරුණු පටන් ගමු. Position sizing සහ risk math උදාහරණ ඔයාගේ තත්ත්වයට ගළපන්න මේ ප්‍රශ්න දෙකට උත්තර දෙන්න.
+Lesson 1 එකෙන් Module 1 පටන් ගමු. Module 1 අවසානයේ ප්‍රශ්න තුනට උත්තර දුන්නාට පස්සේ Module 2 වෙත යමු. Position sizing සහ risk math උදාහරණ ඔයාගේ තත්ත්වයට ගළපන්න මේ ප්‍රශ්න දෙකට උත්තර දෙන්න.
 
 1. ඔයා දැනට භාවිත කරන්නේ Forex Broker එකක් (MT4/MT5 හරහා XAUUSD) ද, නැත්නම් Futures Platform එකක් (Topstep, Apex හෝ Tradovate හරහා GC/MGC/1OZ) ද?
 2. ඔයාගේ account size එක හෝ target කරන funded account size එක කීයද?
